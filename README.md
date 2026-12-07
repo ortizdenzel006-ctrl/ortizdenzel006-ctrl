@@ -16,15 +16,12 @@ BS Information Technology
 <p align="left"> <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 <a href="
 
-// Requirement 2: Arrow function 1
-const doubleVal = (n) => n * 2;
-// Requirement 2: Arrow function 2 & Requirement 3: Spread operator on arrays
-const combineWithDefaults = (arr) => [...arr, 99, 100];
+// Requirement 3: Let variable 1
+let scores = [40, 75, 80, 95];
+// Requirement 3: Let variable 2
+let bonus = [5, 12, 20, 2];
 
-const original = [1, 2, 3];
-// Requirement 1: Array using .map()
-const mapped = original.map((n) => doubleVal(n));
-const combined = combineWithDefaults(mapped);
+
 
 
 
