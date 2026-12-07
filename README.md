@@ -16,28 +16,11 @@ BS Information Technology
 <p align="left"> <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 <a href="
 
-// Requirement 3: Arrow function 1
-const matchesCategory = (item, cat) => item.category === cat;
-// Requirement 3: Arrow function 2
-const getNames = (arr) => arr.map((i) => i.name);
+// Requirement 2: Arrow function 1
+const doubleVal = (n) => n * 2;
+// Requirement 2: Arrow function 2 & Requirement 3: Spread operator on arrays
+const combineWithDefaults = (arr) => [...arr, 99, 100];
 
-// Requirement 4: Object instance 1
-const emp = new Employee("Goy", "E101");
-// Requirement 4: Object instance 2
-const mgr = new Manager("Bob", "M201", "Engineering");
-
-console.log(emp, mgr);
-
-// Requirement 2: Object literal 1
-const item1 = { name: "Shirt", category: "Apparel" };
-// Requirement 2: Object literal 2
-const item2 = { name: "Pants", category: "Apparel" };
-
-const items = [item1, item2, { name: "Phone", category: "Electronics" }];
-
-// Requirement 1: Array using .filter()
-const apparelOnly = items.filter((item) => matchesCategory(item, "Apparel"));
-console.log(getNames(apparelOnly));
 
 
 
