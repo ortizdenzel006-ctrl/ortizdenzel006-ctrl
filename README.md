@@ -42,5 +42,12 @@ class Manager extends Employee {
   }
 }
 
+// Requirement 4: Object instance 1
+const emp = new Employee("Goy", "E101");
+// Requirement 4: Object instance 2
+const mgr = new Manager("Bob", "M201", "Engineering");
+
+console.log(emp, mgr);
+
 
 
