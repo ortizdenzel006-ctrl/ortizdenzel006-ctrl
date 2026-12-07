@@ -28,5 +28,12 @@ const mgr = new Manager("Bob", "M201", "Engineering");
 
 console.log(emp, mgr);
 
+// Requirement 2: Object literal 1
+const item1 = { name: "Shirt", category: "Apparel" };
+// Requirement 2: Object literal 2
+const item2 = { name: "Pants", category: "Apparel" };
+
+const items = [item1, item2, { name: "Phone", category: "Electronics" }];
+
 
 
