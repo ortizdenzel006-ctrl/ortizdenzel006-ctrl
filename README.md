@@ -16,31 +16,10 @@ BS Information Technology
 <p align="left"> <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 <a href="
 
-// Requirement 1: Class 1
-class Person {
-  // Requirement 3: Constructor 1
-  constructor(name) {
-    this.name = name;
-  }
-}
-
-// Requirement 1: Class 2 & Requirement 2: Inheritance
-class Employee extends Person {
-  // Requirement 3: Constructor 2
-  constructor(name, empId) {
-    super(name);
-    this.empId = empId;
-  }
-}
-
-// Requirement 1: Class 3 & Requirement 2: Inheritance
-class Manager extends Employee {
-  // Requirement 3: Constructor 3
-  constructor(name, empId, department) {
-    super(name, empId);
-    this.department = department;
-  }
-}
+// Requirement 3: Arrow function 1
+const matchesCategory = (item, cat) => item.category === cat;
+// Requirement 3: Arrow function 2
+const getNames = (arr) => arr.map((i) => i.name);
 
 // Requirement 4: Object instance 1
 const emp = new Employee("Goy", "E101");
