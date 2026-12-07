@@ -16,5 +16,10 @@ BS Information Technology
 <p align="left"> <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 <a href="
 
-
+// Requirement 2: Let variable 1
+let sum = 0;
+// Requirement 2: Let variable 2
+let count = 0;
+// Requirement 2: Let variable 3
+let status = "Processing";
 
