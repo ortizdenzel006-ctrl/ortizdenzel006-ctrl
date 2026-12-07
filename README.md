@@ -24,3 +24,11 @@ const combined = combine(a, b);
 // Requirement 3: Template literal 2
 console.log(`${format("Combined array length is " + combined.length)}`);
 console.log(format("First item is " + combined[0]));
+
+// Requirement 1: Const variable 1
+const limit = 5;
+// Requirement 1: Const variable 2
+const factor = 2;
+// Requirement 1: Const variable 3
+const prefix = "Index:";
+
