@@ -17,25 +17,4 @@ BS Information Technology
 <a href="
 
 
-const a = [1, 2];
-const b = [3, 4];
-const combined = combine(a, b);
-
-// Requirement 3: Template literal 2
-console.log(`${format("Combined array length is " + combined.length)}`);
-console.log(format("First item is " + combined[0]));
-
-// Requirement 1: Const variable 1
-const limit = 5;
-// Requirement 1: Const variable 2
-const factor = 2;
-// Requirement 1: Const variable 3
-const prefix = "Index:";
-
-// Requirement 2: Let variable 1
-let sum = 0;
-// Requirement 2: Let variable 2
-let count = 0;
-// Requirement 2: Let variable 3
-let status = "Processing";
 
