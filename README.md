@@ -23,3 +23,11 @@ let count = 0;
 // Requirement 2: Let variable 3
 let status = "Processing";
 
+// Requirement 1: Const variable 1
+const limit = 5;
+// Requirement 1: Const variable 2
+const factor = 2;
+// Requirement 1: Const variable 3
+const prefix = "Index:";
+
+
