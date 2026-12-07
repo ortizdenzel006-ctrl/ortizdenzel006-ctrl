@@ -24,5 +24,14 @@ class Person {
   }
 }
 
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class Employee extends Person {
+  // Requirement 3: Constructor 2
+  constructor(name, empId) {
+    super(name);
+    this.empId = empId;
+  }
+}
+
 
 
