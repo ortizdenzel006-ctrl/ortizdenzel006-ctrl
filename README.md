@@ -26,6 +26,11 @@ let passing = scores.filter((s) => s >= 75);
 // Requirement 1: Array using .filter() (Array 2)
 let highBonus = bonus.filter((b) => b >= 10);
 
+// Requirement 2: Loop
+for (let i = 0; i < passing.length; i++) {
+  console.log(passing[i]);
+}
+
 
 
 
