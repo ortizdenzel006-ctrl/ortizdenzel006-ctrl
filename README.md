@@ -16,26 +16,13 @@ BS Information Technology
 <p align="left"> <a href="https://www.github.com/ortizdenzel006-ctrl" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
 <a href="
 
-// Requirement 2: Let variable 1
-let sum = 0;
-// Requirement 2: Let variable 2
-let count = 0;
-// Requirement 2: Let variable 3
-let status = "Processing";
-
-// Requirement 3: Loop 1
-for (let i = 0; i < limit; i++) {
-  // Requirement 4: Conditional
-  if (i % 2 === 0) {
-    sum += i * factor;
+// Requirement 1: Class 1
+class Person {
+  // Requirement 3: Constructor 1
+  constructor(name) {
+    this.name = name;
   }
 }
-// Requirement 3: Loop 2
-while (count < limit) {
-  count++;
-}
-
-console.log(prefix, sum, count, status);
 
 
 
