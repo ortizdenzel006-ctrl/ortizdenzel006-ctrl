@@ -33,5 +33,14 @@ class Employee extends Person {
   }
 }
 
+// Requirement 1: Class 3 & Requirement 2: Inheritance
+class Manager extends Employee {
+  // Requirement 3: Constructor 3
+  constructor(name, empId, department) {
+    super(name, empId);
+    this.department = department;
+  }
+}
+
 
 
