@@ -30,6 +30,12 @@ for (let i = 0; i < limit; i++) {
     sum += i * factor;
   }
 }
+// Requirement 3: Loop 2
+while (count < limit) {
+  count++;
+}
+
+console.log(prefix, sum, count, status);
 
 
 
