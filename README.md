@@ -20,3 +20,7 @@ BS Information Technology
 const a = [1, 2];
 const b = [3, 4];
 const combined = combine(a, b);
+
+// Requirement 3: Template literal 2
+console.log(`${format("Combined array length is " + combined.length)}`);
+console.log(format("First item is " + combined[0]));
